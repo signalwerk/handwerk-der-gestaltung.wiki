@@ -1,5 +1,7 @@
 [Original Liste](https://docs.google.com/spreadsheets/d/1ajgz88rmgsL0ziZxbUTNikcjKuOAd2XcVunDOHPm0sw/edit#gid=0) von [verein-fuer-die-schwarze-kunst.de](http://www.verein-fuer-die-schwarze-kunst.de/index.php?id=18)
 
+Werkstätten der schwarzen Kunst (rot), Druckmuseen (grün), Schriftgießereien (blau), Schulen/Hochschulen mit angeschlossenen Werkstätten (gelb) und Papiermühlen/-museen (orange).
+
 Kopie:
 
 | Titel                                                                                              | Strasse                                                              | Ort                                            | Telefon             | Web                                                                                                                    | Mail                                        | latitude    | longitude    | hexcolor | 
